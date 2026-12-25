@@ -15,7 +15,7 @@
 3. Sao chép `.env.example` thành `.env`. Sửa `MYSQL_URL` theo tài khoản MySQL của bạn. Ví dụ cấu trúc: `mysql://root:MẬT_KHẨU@127.0.0.1:3306/cinehub`. Nếu mật khẩu chứa ký tự đặc biệt, phải mã hóa URL (ví dụ `@` là `%40`, `#` là `%23`).
 4. Chạy `npm ci` rồi `npm start` trong thư mục chứa `package.json`, hoặc nhấp đúp `Chay_CineHub.cmd` (hay `Run.cmd`) sau khi sửa `.env`. Mở http://localhost:3000. Khi chạy lần đầu, ứng dụng tạo các bảng theo `database/schema.sql` và nạp phim ngắn minh họa.
 
-> **Lưu ý về khởi tạo nhanh:** Để thuận tiện cho việc cài đặt và chạy thử dự án, nhóm có nhờ công cụ hỗ trợ tạo sẵn file `.cmd` (`Chay_CineHub.cmd` / `Run.cmd`) giúp tự động sao chép `.env` từ `.env.example`, cài đặt thư viện (`npm ci`) nếu chưa có `node_modules` và khởi chạy server nhanh chóng chỉ bằng một cú nhấp chuột.
+> **về khởi tạo nhanh:** Để thuận tiện cho việc cài đặt và chạy thử dự án, nhóm có nhờ công cụ hỗ trợ tạo sẵn file `.cmd` (`Chay_CineHub.cmd` / `Run.cmd`) giúp tự động sao chép `.env` từ `.env.example`, cài đặt thư viện (`npm ci`) nếu chưa có `node_modules` và khởi chạy server nhanh chóng chỉ bằng một cú nhấp chuột.
 5. Các tập mẫu có sẵn HLS. Để **tải MP4 mới**, cài FFmpeg và thêm vào PATH, hoặc đặt `FFMPEG_PATH` tới tệp `ffmpeg.exe`.
 
 Tài khoản sẵn cho localhost, chỉ dùng để demo:
