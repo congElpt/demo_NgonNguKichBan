@@ -4,7 +4,7 @@ Thư mục này chứa mã nguồn, báo cáo và video demo cho dự án **Cine
 
 ## Tài liệu & Video Demo
 
-- **Video demo đã thuyết minh:** [CineHub_Demo_Thuyet_Minh.mp4](./CineHub_Demo_Thuyet_Minh.mp4)
+- **Video demo có sử dụng giọng đọc AI:** [CineHub_Demo_Thuyet_Minh.mp4](./CineHub_Demo_Thuyet_Minh.mp4)
 - **Báo cáo PDF:** [BaoCao_NgonNguKichBan.pdf](./BaoCao_NgonNguKichBan.pdf)
 
 ## Cấu trúc thư mục
