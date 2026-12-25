@@ -43,4 +43,4 @@ Trang quản trị: http://localhost:3000/admin, sau khi đăng nhập tài kho�
 - Xác thực dùng BCrypt và JWT trong cookie HttpOnly, kèm phiên để thu hồi khi khóa tài khoản hoặc đổi mật khẩu. Bản demo chạy một tiến trình; khởi động lại cần đăng nhập lại.
 - Có thể chạy kiểm thử bằng `MYSQL_TEST_URL=mysql://…/cinehub_test npm test` (trên PowerShell đặt `$env:MYSQL_TEST_URL` trước). Dùng database riêng kết thúc bằng `_test`, tuyệt đối không dùng database đang có dữ liệu thật.
 
-Đây là bản chạy thử tại localhost, chưa triển khai dịch vụ công khai. Chỉ tải lên nội dung bạn được phép sử dụng.
+
